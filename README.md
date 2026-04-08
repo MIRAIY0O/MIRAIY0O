@@ -1,4 +1,5 @@
-## Hi there 👋
+
+![17756755776663287110906491965140](https://github.com/user-attachments/assets/be61768b-e016-463e-8b7c-4dd62b408a05)
 
 <!--
 **MIRAIY0O/MIRAIY0O** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
